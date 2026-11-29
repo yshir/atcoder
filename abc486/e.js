@@ -42,9 +42,5 @@ while (T--) {
     }
   }
 
-  let ans = 0n;
-  for (const v of dp) {
-    ans = max(ans, v);
-  }
-  console.log(ans.toString());
+  console.log(max(...dp).toString());
 }
